@@ -2,21 +2,23 @@
 <head>
     <meta charset="UTF-8">
     <title>Contacts</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <html lang="en">
     <a href ='#main-content'>Skip to main content</a>
     <header>
-    <img src="media/images/rescue-logo_c.png"
+    <div class="centered">
+        <img src="media/images/rescue-logo_c.png"
         alt="Twin Cities Animal Rescue logo featuring a cartoon image of a dog."
         width="300"
         height="300">
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact Us</a></li>
-            <li><a href="services.html">Our Services</a></li>
-        </ul>    
+    </div>
+    <nav id="site-navigation">
+        <a href="index.html" class="sitenav">Home</a>
+        <a href="about.html" class="sitenav">About</a>
+        <a href="services.html" class="sitenav">Our Services</a>
+        <a href="contact.html" class="sitenav">Contact Us</a>
     </nav>
     </header>
     <main id="main-content">
@@ -46,6 +48,9 @@
             <br>
             <label for="message">Please include a short message indicating why you wish to work with us.</label>
             <input type="text" id="message" name="message" required>
+            <br>
+            <button type="submit">Submit</button>
+            <button type="reset">Clear</button>
         </form>
     </fieldset>
     <h2>Our Service Area</h2>
